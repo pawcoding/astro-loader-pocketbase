@@ -1,3 +1,10 @@
+## [4.0.10](https://github.com/pawcoding/astro-loader-pocketbase/compare/v4.0.9...v4.0.10) (2026-12-03)
+
+### 🏗 Dependency updates
+
+* **deps:** update dependencies ([e98572b](https://github.com/pawcoding/astro-loader-pocketbase/commit/e98572b90fada1001933e4207860c4b9a2d94523))
+* **deps:** update dependency semantic-release to v26 ([f0c6986](https://github.com/pawcoding/astro-loader-pocketbase/commit/f0c69863692290342eec9a18dcf86209d3111e06))
+
 ## [4.0.9](https://github.com/pawcoding/astro-loader-pocketbase/compare/v4.0.8...v4.0.9) (2026-11-01)
 
 ### 🏗 Dependency updates
