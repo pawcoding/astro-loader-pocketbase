@@ -3,7 +3,7 @@ import { z } from "astro/zod";
 /**
  * Entry for a collections schema in PocketBase.
  */
-export const pocketBaseSchemaEntry = z.object({
+const pocketBaseSchemaEntry = z.object({
   /**
    * Flag to indicate if the field is hidden.
    * Hidden fields are not returned in the API response.
