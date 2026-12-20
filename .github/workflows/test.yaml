@@ -86,3 +86,7 @@ jobs:
           # Run tests
           - name: 🧪 Run tests
             run: npm run test
+
+          # Check for dead code
+          - name: ✂️ Run knip
+            run: npm run knip -- --reporter github-actions

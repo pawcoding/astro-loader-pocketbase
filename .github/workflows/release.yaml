@@ -85,6 +85,10 @@ jobs:
           - name: 🧪 Run tests
             run: npm run test
 
+          # Check for dead code
+          - name: ✂️ Run knip
+            run: npm run knip -- --reporter github-actions
+
       # Create release
       - name: 🚀 Create release
         if: github.repository == 'pawcoding/astro-loader-pocketbase'
