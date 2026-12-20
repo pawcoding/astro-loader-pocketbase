@@ -1,3 +1,15 @@
+## [4.0.11](https://github.com/pawcoding/astro-loader-pocketbase/compare/v4.0.10...v4.0.11) (2026-12-20)
+
+* **knip:** setup knip for dead-code reporting ([dcb948c](https://github.com/pawcoding/astro-loader-pocketbase/commit/dcb948c366f0af1a3ebef5cebcbc617d1dd2fc24))
+
+### 🛠️ Code Refactoring
+
+* remove dead-code ([0212f92](https://github.com/pawcoding/astro-loader-pocketbase/commit/0212f92770b6ecdca8af2b32a1133947811cb463))
+
+### 🏗 Dependency updates
+
+* **deps:** update dev dependencies ([ebfe94e](https://github.com/pawcoding/astro-loader-pocketbase/commit/ebfe94ea6c7068268ffc398dcddf178189af2cdc))
+
 ## [4.0.10](https://github.com/pawcoding/astro-loader-pocketbase/compare/v4.0.9...v4.0.10) (2026-12-03)
 
 ### 🏗 Dependency updates
